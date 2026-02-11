@@ -1,0 +1,97 @@
+body {
+    font-family: "Happy Monkey", system-ui;
+    text-align: center;
+    background: linear-gradient(#a2d2ff,#EFB0C9);
+    color: #ffffff;
+    
+}
+
+#roundimg {
+    width: 150px;
+    border-radius: 50%;
+    border: 5px solid #EFB0C9
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 1px black;
+}
+
+#bday-age {
+    background: #EFB0C9;
+    font-size: 40px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #EFB0C9;
+    font-size: 25px;
+    padding: 6px 12px;
+    border-radius: 8px
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.gift-section {
+    margin: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.hover {
+    margin-top: 0;
+}
+.gift-cover{
+    width: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url(gift-cover.jpg);
+    background-size: cover;
+    height: 400px;
+}
+
+.gift-cover:hover {
+    background-image: url(Cat%20Love%20GIF%20by%20Mochimons.gif);
+}
+
+#second-gift:hover {
+    background-image: url(Flirty%20Reaction%20GIF%20by%20MOODMAN.gif);
+}
+
+#third-gift:hover {
+    background-image: url(Albert%20Einstein%20Vintage%20GIF%20by%20US%20National%20Archives.gif);
+}
+
+#fourth-gift:hover {
+    background-image: url(Dog%20Driving%20GIF.gif);
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+#gift-img-cheers:hover {
+    background-image: url(Celebrate%20In%20Love%20GIF%20by%20HBO%20Max.gif);
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
